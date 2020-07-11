@@ -42,5 +42,7 @@ Wait a little moment till you see the compilation is finished.
 and install your freshly created Plugin. Open or reload you iitc browser window.
 
 
-You should be see the good old "Hello World" message.
+You should see the good old "Hello World" message.
+
+Congratulation for your first IITC-Plugin.
 
