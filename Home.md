@@ -1,6 +1,6 @@
 # Tutorial
 
-Example for https://github.com/McBen/IITCPluginKit
+This is a tutorial for https://github.com/McBen/IITCPluginKit
 
 Lets get started: 
 1. [[Install and Setup|1. Install and Setup]].
