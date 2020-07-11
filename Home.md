@@ -1,1 +1,1 @@
-Welcome to the IITCPluginKit_Example wiki!
+Lets get started: [[Install and Setup|Install and Setup]].
