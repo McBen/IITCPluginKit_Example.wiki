@@ -32,6 +32,12 @@ If you got an error it's most likley about an incompatible node version.
 `yarn autobuild`
 
 This will start building your code everytime you save your changes. Additional it provides a small fileserver to ease installation.
+Wait a little moment till you see the compilation is finished.
+(something like:  
+`[0] Built at: 2020-07-11 22:35:01`  
+`[0]                                Asset      Size  Chunks             Chunk Names`  
+`[0] iitc_plugin_CountPortals.dev.user.js  23.7 KiB    main  [emitted]  main`...   
+)
 - Open http://localhost:8100  
 and install your freshly created Plugin. Open or reload you iitc browser window.
 
