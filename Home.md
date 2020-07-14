@@ -6,3 +6,4 @@ Lets get started:
 * [[1. Install and Setup]]
 * [[2. Starting Buttons]]
 * [[3. The calculation]]
+* [[4. The Dialog]]
