@@ -7,3 +7,4 @@ Lets get started:
 * [[2. Starting Buttons]]
 * [[3. The calculation]]
 * [[4. The Dialog]]
+* [[5. Map Icons]]
