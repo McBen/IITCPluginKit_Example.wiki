@@ -9,3 +9,4 @@ Lets get started:
 * [[4. The Dialog]]
 * [[5. Map Icons]]
 * [[6. Hooks]]
+* [[7. Release]]
