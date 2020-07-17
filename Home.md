@@ -8,3 +8,4 @@ Lets get started:
 * [[3. The calculation]]
 * [[4. The Dialog]]
 * [[5. Map Icons]]
+* [[6. Hooks]]
