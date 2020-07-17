@@ -10,3 +10,4 @@ Lets get started:
 * [[5. Map Icons]]
 * [[6. Hooks]]
 * [[7. Release]]
+* [[8. Debugging]]
